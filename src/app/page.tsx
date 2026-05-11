@@ -64,7 +64,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/black-wooden-table_417767-153.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/black-wooden-table_417767-153.jpg?_wi=1"
       imageAlt="Ambiente del restaurante"
       mediaAnimation="blur-reveal"
       avatars={[
@@ -146,7 +146,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/foie-gras-with-vegetable-salad_1203-9263.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/black-wooden-table_417767-153.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/black-wooden-table_417767-153.jpg?_wi=2",
           imageAlt: "gourmet plate food restaurant",
         },
         {
@@ -170,7 +170,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/fruit-compote-mixed-fruit-compote-with-ice_140725-1140.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-women-eating-together_23-2149061571.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-women-eating-together_23-2149061571.jpg?_wi=1",
           imageAlt: "gourmet plate food restaurant",
         },
       ]}
@@ -246,7 +246,7 @@ export default function LandingPage() {
           handle: "@ana",
           testimonial: "Excelente servicio y comida.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-women-eating-together_23-2149061571.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-women-eating-together_23-2149061571.jpg?_wi=2",
         },
         {
           id: "2",
