@@ -185,7 +185,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       faqs={[
         {
-          id: "1",          title: "¿Necesito reservar?",          content: "Es recomendable reservar mesa."},
+          id: "1",          title: "¿Necesito reservar?",          content: "Es recomendable reservar mesa. Haz clic aquí para asegurar tu lugar."},
         {
           id: "2",          title: "¿Tienen menú vegano?",          content: "Sí, disponemos de opciones."},
         {
@@ -194,6 +194,7 @@ export default function LandingPage() {
       title="Preguntas Frecuentes"
       description="Todo lo que necesitas saber."
       faqsAnimation="slide-up"
+      buttons={[{ text: "Reservar ahora", href: "#contact" }]}
     />
   </div>
 
